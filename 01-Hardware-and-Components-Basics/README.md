@@ -5,20 +5,10 @@
 
 ---
 
-## Topics & Assignment Checklist
+## Topics
 
-- [ ] [Overview of Hardware Components](./Overview-of-Hardware-Components)
-- [ ] [Motherboard and CPU](./Motherboard-and-CPU)
-- [ ] [RAM and Storage](./RAM-and-Storage)
-- [ ] [GPUs and Cooling Systems](./GPUs-and-Cooling-Systems)
-- [ ] [Assemble and Disassemble a PC](./Assemble-and-Disassemble-PC)
-
----
-
-## Shared Passport Folder
-
-All hardware diagnostic reports, screenshots, CSV inventories, and the final `pc_passport.pdf` are collected in [`./pc_hardware_passport`](./pc_hardware_passport).
-
-## Module PDF Submissions
-
-Final module-wise PDF assignment files go in [`./PDF-Submissions`](./PDF-Submissions).
+1. [01-Overview-of-Hardware-Components](./01-Overview-of-Hardware-Components)
+2. [02-Motherboard-and-CPU](./02-Motherboard-and-CPU)
+3. [03-RAM-and-Storage](./03-RAM-and-Storage)
+4. [04-GPUs-and-Cooling-Systems](./04-GPUs-and-Cooling-Systems)
+5. [05-Assemble-and-Disassemble-PC](./05-Assemble-and-Disassemble-PC)

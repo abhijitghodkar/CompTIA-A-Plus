@@ -1,6 +1,8 @@
-# Assemble and Disassemble a PC
+# 05 - Assemble and Disassemble a PC
 
-## Tasks (save outputs in `../pc_hardware_passport/`)
+**Summary:** Practical (1 hour): Full hands-on session: Assemble and disassemble a desktop PC. Task: Document the process with labeled steps.
+
+## Tasks
 
 1. **`upgrade_fit_check.csv`** — Fictional college lab block check for adding 16 GB DDR5 stick, extra NVMe M.2 SSD, 3.5-inch HDD, and PCIe graphics card (`item`, `fits`, `evidence_file`).
 2. **`before_inventory.txt`** — Baseline inventory (commands above output for RAM modules, drives, CPU name, GPU name).

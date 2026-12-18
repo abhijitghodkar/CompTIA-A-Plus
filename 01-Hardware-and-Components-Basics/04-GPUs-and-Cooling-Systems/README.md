@@ -1,6 +1,8 @@
-# GPUs and Cooling Systems
+# 04 - GPUs and Cooling Systems
 
-## Tasks (save outputs in `../pc_hardware_passport/`)
+**Summary:** Theory (30 min): Basics of GPUs and cooling systems (air vs. liquid cooling). Practical (30 min): Identify a GPU and cooling system in a PC setup.
+
+## Tasks
 
 1. **`day4_gpu_report.txt`** — Design workstation of a fictional Surat textile studio: GPU name, integrated vs dedicated, video memory, driver version & date, screen resolution & refresh rate.
 2. **`gpu_idle.png` & `gpu_video.png`** — Task Manager Performance GPU panel screenshots at idle and after 1 minute of fullscreen 1080p video playback.
