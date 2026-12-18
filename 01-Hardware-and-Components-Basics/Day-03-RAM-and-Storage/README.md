@@ -1,0 +1,8 @@
+# Day 3: RAM and Storage
+
+## Tasks (save outputs in `../pc_hardware_passport/`)
+
+1. **`day3_ram_report.txt`** — Billing PC of a fictional 3-branch kirana chain: each RAM module's size, DDR generation, rated speed, slot label, and slots used out of total.
+2. **`day3_storage_report.txt`** — Every drive's model, capacity, type (HDD/SSD), interface (SATA/NVMe), and health status.
+3. **`storage_speed_proof.txt`** — Copy speed measurement using a 1 GB test file (`1024 / seconds` MB/s; delete test files afterwards).
+4. **`ram_pressure_proof.txt`** — Memory readings at idle and above 80% memory usage (`Available MBytes` & `Pages/sec`).

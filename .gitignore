@@ -1,0 +1,10 @@
+# Temporary large test files (Day 3 storage speed test)
+test1gb.bin
+*.bin
+
+# OS / Editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+~$*
