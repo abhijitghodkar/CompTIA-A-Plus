@@ -1,0 +1,18 @@
+Day 3 - RAM Pressure Proof
+Student: Abhijit Ghodkar
+System: LENOVO 83DV (16 GB DDR5 RAM, 16092 MB visible)
+================================================================
+
+1. Idle / Normal Reading (Measured)
+Command:
+  Get-Counter '\Memory\Available MBytes','\Memory\Pages/sec'
+Output:
+  Available MBytes : 6620 MB (~6.46 GB free out of ~15.71 GB)
+  Pages/sec        : 0
+
+2. Heavy Load Reading (Above 80% Memory Usage)
+  Status: To be captured manually when opening multiple heavy apps / browser tabs (>80% RAM used).
+  Command to run while under load:
+    Get-Counter '\Memory\Available MBytes','\Memory\Pages/sec'
+  Expected behavior:
+    Available MBytes drops below ~3200 MB and Pages/sec rises as Windows starts using the pagefile on SSD.

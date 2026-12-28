@@ -1,0 +1,27 @@
+Day 4 - GPU & Display Report
+Student: Abhijit Ghodkar
+System: LENOVO 83DV
+================================================================
+
+Command:
+  Get-CimInstance Win32_VideoController | Select-Object Name, AdapterCompatibility, DriverVersion, DriverDate, CurrentHorizontalResolution, CurrentVerticalResolution, CurrentRefreshRate
+  nvidia-smi --query-gpu=name,memory.total,driver_version,temperature.gpu,clocks.current.graphics --format=csv
+
+1. Dedicated GPU
+  Name            : NVIDIA GeForce RTX 4050 Laptop GPU
+  Manufacturer    : NVIDIA
+  Type            : Dedicated (discrete) laptop GPU
+  Video Memory    : 6141 MiB (6 GB GDDR6 via nvidia-smi; WMI caps AdapterRAM display at 4095 MB)
+  Driver Version  : 32.0.15.7705 (NVIDIA 577.05)
+  Driver Date     : 03-08-2025
+  Idle Temp/Clock : 44 C | 630 MHz (measured via nvidia-smi)
+
+2. Integrated GPU
+  Name            : Intel(R) UHD Graphics
+  Manufacturer    : Intel Corporation
+  Type            : Integrated (built inside CPU)
+  Shared VRAM     : 2048 MB reported by WMI (shares system RAM)
+  Driver Version  : 32.0.101.7088
+  Driver Date     : 17-06-2026
+  Resolution      : 1920 x 1080 (Full HD)
+  Refresh Rate    : 144 Hz

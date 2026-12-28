@@ -1,0 +1,21 @@
+Day 3 - Storage Copy Speed Proof (1 GB Test File)
+Student: Abhijit Ghodkar
+Drive Tested: Micron MTFDKCD512QGN-1BN1AABLA (NVMe SSD)
+================================================================
+
+Test Method (PowerShell):
+  1. Created 1 GB (1,073,741,824 bytes) test file: fsutil file createnew test_src.bin 1073741824
+  2. Timed file copy to test_dst.bin using System.Diagnostics.Stopwatch and Copy-Item
+  3. Calculated speed using: 1024 / seconds (MB/s)
+  4. Deleted both temporary test files immediately after test
+
+Actual Results:
+  File Size          : 1024 MB (1 GB)
+  Create Time        : 18 ms
+  Copy Time          : 0.461 seconds
+  Calculated Speed   : 1024 / 0.461 = 2222.2 MB/s
+  Test Files Deleted : Yes (True)
+
+Observation:
+  Because this is an NVMe M.2 SSD (no moving platters), sequential copy speed is very fast
+  compared to a normal SATA SSD (~500 MB/s) or mechanical HDD (~80-150 MB/s).

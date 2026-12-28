@@ -1,0 +1,27 @@
+Day 3 - RAM Report
+Student: Abhijit Ghodkar
+System: LENOVO 83DV (x64-based PC, Windows 11 Home Single Language 64-bit)
+================================================================
+
+Command:
+  Get-CimInstance Win32_PhysicalMemoryArray | Select-Object MemoryDevices, @{N="MaxCapacity_GB";E={[math]::Round($_.MaxCapacity/1MB,2)}}
+  Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, BankLabel, Manufacturer, PartNumber, @{N="Capacity_GB";E={[math]::Round($_.Capacity/1GB,2)}}, Speed, ConfiguredClockSpeed, SMBIOSMemoryType
+
+Output:
+  Total Slots      : 2
+  Slots Used       : 1 of 2
+  Max Capacity     : 64 GB
+
+Installed Module Details:
+  Slot Label       : Controller0-ChannelA-DIMM0 (BANK 0)
+  Manufacturer     : Samsung
+  Part Number      : M425R2GA3EB0-CWMOD
+  Size             : 16 GB (15.71 GB usable in Windows)
+  Generation       : DDR5 (SMBIOSMemoryType = 34)
+  Form Factor      : SO-DIMM (laptop module)
+  Rated Speed      : 5600 MT/s
+  Running Speed    : 4800 MT/s (configured clock speed)
+
+Note:
+- Second SO-DIMM slot is free. Installing another matching 16 GB DDR5 SO-DIMM will enable 32 GB dual-channel memory.
+- (Note on README scenario: Report uses my actual lab laptop readings from OS commands.)

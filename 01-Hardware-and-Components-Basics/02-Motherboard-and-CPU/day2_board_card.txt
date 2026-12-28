@@ -1,0 +1,30 @@
+Day 2 - Motherboard & BIOS/UEFI Card
+Student: Abhijit Ghodkar
+================================================================
+
+Command:
+  Get-CimInstance Win32_BaseBoard | Select-Object Manufacturer, Product, Version
+Output:
+  Manufacturer : LENOVO
+  Product      : LNVNB161216
+  Version      : SDK0T76485 WIN
+
+Command:
+  Get-CimInstance Win32_ComputerSystem | Select-Object Manufacturer, Model, SystemType
+Output:
+  Manufacturer : LENOVO
+  Model        : 83DV (Lenovo LOQ series laptop)
+  SystemType   : x64-based PC
+
+Command:
+  Get-CimInstance Win32_BIOS | Select-Object Manufacturer, SMBIOSBIOSVersion, ReleaseDate
+Output:
+  Manufacturer      : LENOVO
+  SMBIOSBIOSVersion : NECN54WW
+  ReleaseDate       : 30-09-2026
+
+Summary:
+- Form Factor   : Custom laptop motherboard (proprietary Lenovo LOQ chassis layout, not standard desktop ATX/mATX)
+- Chipset       : Intel 700-series mobile chipset (HM770 family, SMBus ID 7A23)
+- Firmware Mode : UEFI (64-bit Windows 11)
+- Note          : Exact chipset/support BIOS page can be cross-checked on support.lenovo.com using model "83DV".

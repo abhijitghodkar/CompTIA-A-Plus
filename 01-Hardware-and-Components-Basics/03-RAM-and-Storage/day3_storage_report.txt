@@ -1,0 +1,25 @@
+Day 3 - Storage Report
+Student: Abhijit Ghodkar
+System: LENOVO 83DV
+================================================================
+
+Command:
+  Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, @{N="Size_GB";E={[math]::Round($_.Size/1GB,2)}}, HealthStatus, OperationalStatus
+
+Output:
+  Model              : Micron MTFDKCD512QGN-1BN1AABLA
+  Media Type         : SSD (Solid State Drive)
+  Interface / Bus    : NVMe (M.2 PCIe)
+  Capacity           : 476.94 GB usable (512 GB class)
+  Health Status      : Healthy
+  Operational Status : OK
+
+Command:
+  Get-CimInstance Win32_DiskDrive | Select-Object Model, InterfaceType, MediaType, @{N="Size_GB";E={[math]::Round($_.Size/1GB,2)}}, Status
+
+Output:
+  Model         : Micron MTFDKCD512QGN-1BN1AABLA
+  InterfaceType : SCSI (NVMe reports via storage stack)
+  MediaType     : Fixed hard disk media
+  Size_GB       : 476.94
+  Status        : OK

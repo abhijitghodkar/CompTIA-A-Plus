@@ -1,0 +1,32 @@
+Day 2 - Motherboard Slot Usage Map
+Student: Abhijit Ghodkar
+System: LENOVO 83DV / LNVNB161216
+================================================================
+
+1. RAM Slots (SO-DIMM - DDR5)
+Command:
+  Get-CimInstance Win32_PhysicalMemoryArray | Select-Object MemoryDevices, @{N="MaxCapacity_GB";E={[math]::Round($_.MaxCapacity/1MB,2)}}
+  Get-CimInstance Win32_PhysicalMemory | Select-Object DeviceLocator, BankLabel, Manufacturer, @{N="Capacity_GB";E={[math]::Round($_.Capacity/1GB,2)}}, Speed
+Output:
+  Total Slots   : 2 (Max Supported: 64 GB)
+  Slot 1 (DIMM0): USED - 16 GB Samsung DDR5-5600 SO-DIMM (running at 4800 MT/s)
+  Slot 2 (DIMM1): FREE - Available for DDR5 SO-DIMM upgrade
+
+2. Storage / M.2 Slots
+Command:
+  Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, @{N="Size_GB";E={[math]::Round($_.Size/1GB,2)}}
+Output:
+  M.2 Slot 1 (NVMe): USED - Micron MTFDKCD512QGN-1BN1AABLA (476.94 GB NVMe SSD)
+  M.2 Slot 2 (NVMe): FREE / check physically on board (most LOQ 83DV models have 2 M.2 2280 slots)
+  SATA 2.5"/3.5"   : No internal desktop SATA drive bay (laptop chassis)
+
+3. Expansion / System Slots (OS SMBIOS Table)
+Command:
+  Get-CimInstance Win32_SystemSlot | Select-Object SlotDesignation, CurrentUsage
+Output:
+  J6C1 : Status 4 (In Use)   - e.g., internal PCIe device (GPU / NVMe / Wi-Fi)
+  J6D2 : Status 3 (Available)
+  J7C1 : Status 3 (Available)
+  J7D1 : Status 3 (Available)
+  J8C1 : Status 3 (Available)
+  Note : Laptop has no desktop PCIe x16/x1 card slots; slots listed above are internal board connectors/lines.

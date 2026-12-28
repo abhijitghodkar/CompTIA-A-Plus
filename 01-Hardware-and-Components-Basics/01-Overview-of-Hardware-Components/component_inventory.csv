@@ -1,0 +1,7 @@
+component,make_model,key_spec,user_replaceable
+motherboard,LENOVO LNVNB161216 (SDK0T76485 WIN),Intel HM770/700-series laptop board; 2 DDR5 SO-DIMM slots; BIOS NECN54WW,no
+cpu,13th Gen Intel Core i5-13450HX,10 cores / 16 threads; 2.4 GHz base; Socket U3E1 (BGA1964 soldered),no
+ram,Samsung M425R2GA3EB0-CWMOD,16 GB DDR5 SO-DIMM; 5600 MT/s rated (running 4800 MT/s); 1 of 2 slots used,yes
+storage,Micron MTFDKCD512QGN-1BN1AABLA,512 GB class (476.94 GB usable) NVMe M.2 SSD; Healthy,yes
+gpu,NVIDIA GeForce RTX 4050 Laptop GPU + Intel UHD Graphics,6 GB GDDR6 dedicated (RTX 4050) + integrated Intel UHD; 1920x1080 @ 144 Hz,no
+power source,Lenovo Laptop Internal Battery & AC Adapter,External AC-to-DC power adapter (laptop charging brick + battery),yes

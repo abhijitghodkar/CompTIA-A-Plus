@@ -1,0 +1,42 @@
+﻿Day 1 - System Hardware Specification Report
+Student: Abhijit Ghodkar
+System: LENOVO 83DV (Windows 11 Home Single Language, 64-bit)
+================================================================
+
+1. CPU Model and Core Count
+Command:
+  Get-CimInstance Win32_Processor | Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed, SocketDesignation
+Output:
+  Name                      : 13th Gen Intel(R) Core(TM) i5-13450HX
+  NumberOfCores             : 10
+  NumberOfLogicalProcessors : 16
+  MaxClockSpeed             : 2400 MHz (2.4 GHz base clock)
+  SocketDesignation         : U3E1 (BGA1964)
+
+2. Total RAM
+Command:
+  Get-CimInstance Win32_ComputerSystem | Select-Object @{N="TotalRAM_GB";E={[math]::Round($_.TotalPhysicalMemory/1GB,2)}}
+Output:
+  TotalRAM_GB : 15.71 GB (16 GB installed, 16092 MB visible)
+
+3. Storage Drives (Model and Size)
+Command:
+  Get-PhysicalDisk | Select-Object FriendlyName, MediaType, BusType, @{N="Size_GB";E={[math]::Round($_.Size/1GB,2)}}, HealthStatus
+Output:
+  FriendlyName                   MediaType  BusType  Size_GB  HealthStatus
+  Micron MTFDKCD512QGN-1BN1AABLA SSD        NVMe     476.94   Healthy
+
+4. GPU Name(s)
+Command:
+  Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion
+Output:
+  1) NVIDIA GeForce RTX 4050 Laptop GPU   (Driver: 32.0.15.7705) - Dedicated (6141 MiB GDDR6 via nvidia-smi)
+  2) Intel(R) UHD Graphics                (Driver: 32.0.101.7088) - Integrated
+
+5. Motherboard Maker and Model
+Command:
+  Get-CimInstance Win32_BaseBoard | Select-Object Manufacturer, Product, Version
+Output:
+  Manufacturer : LENOVO
+  Product      : LNVNB161216
+  Version      : SDK0T76485 WIN
