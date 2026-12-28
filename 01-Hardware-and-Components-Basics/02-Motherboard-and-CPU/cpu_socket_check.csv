@@ -1,4 +1,0 @@
-cpu_model,socket,cores,threads,base_clock,fits_your_board
-13th Gen Intel Core i5-13450HX,soldered,10,16,2.4 GHz,yes
-13th Gen Intel Core i7-13650HX,soldered,14,20,2.6 GHz,no
-13th Gen Intel Core i5-13400,LGA1700,10,16,2.5 GHz,no

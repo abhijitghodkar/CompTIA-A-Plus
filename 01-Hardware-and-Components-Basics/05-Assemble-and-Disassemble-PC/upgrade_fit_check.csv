@@ -1,5 +1,0 @@
-item,fits,evidence_file
-16 GB DDR5 SO-DIMM stick,yes (1 free DDR5 SO-DIMM slot; max 64 GB total),02-Motherboard-and-CPU/slot_usage_map.txt
-Extra NVMe M.2 SSD,check physically (typical LOQ 83DV has 2 M.2 slots; 1 used),02-Motherboard-and-CPU/slot_usage_map.txt
-3.5-inch SATA HDD,no (laptop chassis has no 3.5-inch drive bay),03-RAM-and-Storage/day3_storage_report.txt
-Desktop PCIe graphics card,no (laptop chassis has no desktop PCIe x16 slot),04-GPUs-and-Cooling-Systems/day4_gpu_report.txt
